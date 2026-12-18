@@ -1,4 +1,4 @@
-const CACHE = 'carnet-valkenburg-20261108-202617';
+const CACHE = 'carnet-valkenburg-20261218-122327';
 const PREFIX = 'carnet-valkenburg-';
 
 const CORE = [
